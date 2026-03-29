@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Booth Pro | Premium Frame Selection</title>
+    <meta name="description" content="Capture and edit photos with professional social media frames.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Photo Booth Pro</h1>
+        <p>Elevate your social media game with professional overlays. Choose your platform, apply your style, and stand out.</p>
+
+        <div class="wizard-container" id="selection-wizard">
+            <!-- Step 1: Select Platform -->
+            <div id="step-1" class="step active">
+                <h2 class="selection-title">1. Choose Your Platform</h2>
+                <div class="grid-selection">
+                    <div class="card" data-platform="instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </div>
+                    <div class="card" data-platform="facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </div>
+                    <div class="card" data-platform="tiktok">
+                        <i class="fab fa-tiktok"></i>
+                        <span>TikTok</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: Select Type -->
+            <div id="step-2" class="step">
+                <h2 class="selection-title">2. Choose Content Type</h2>
+                <div class="grid-selection" id="type-grid">
+                    <!-- Dynamically populated -->
+                </div>
+                <div style="margin-top: 2rem;">
+                    <button id="back-to-platforms" class="card" style="display:inline-flex; width:auto; padding: 0.8rem 1.5rem; flex-direction:row;">
+                        <i class="fas fa-arrow-left" style="font-size: 1rem;"></i>
+                        <span>Back</span>
+                    </button>
+                    <button id="start-editing" class="btn-primary" disabled>Start Editing</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Photo Booth Pro - Professional Frame Solutions</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

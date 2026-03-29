@@ -30,20 +30,40 @@ document.addEventListener('DOMContentLoaded', () => {
     const platform = urlParams.get('p') || 'instagram';
     const type = urlParams.get('t') || 'story';
 
-    const [w, h] = dimensions[platform]?.[type] || [1080, 1080];
-    canvas.width = w;
-    canvas.height = h;
+    // Get config from config.js
+    const config = FRAME_CONFIG[platform]?.[type];
+    if (config) {
+        canvas.width = config.width;
+        canvas.height = config.height;
+    } else {
+        canvas.width = 1080;
+        canvas.height = 1080;
+    }
 
-    // Load Frame
-    const framePath = `assets/frames/${platform}/${type}.png`;
+    // Load Initial Frame
+    const firstFrame = config?.frames[0]?.file || 'frame1.png';
+    const framePath = `assets/frames/${platform}/${type}/${firstFrame}`;
+    window.setFrame(framePath);
+});
+
+// Switch Frame
+window.setFrame = (path) => {
+    window.setLoading(true);
+    frameLoaded = false;
+    frameImage = new Image();
     frameImage.onload = () => {
         // If the frame has a white background (AI generated), process it to be transparent
         processFrameTransparency();
         frameLoaded = true;
         render();
+        window.setLoading(false);
     };
-    frameImage.src = framePath;
-});
+    frameImage.onerror = () => {
+        console.error("Failed to load frame:", path);
+        window.setLoading(false);
+    };
+    frameImage.src = path;
+};
 
 // Process Frame: Convert white to transparent
 function processFrameTransparency() {

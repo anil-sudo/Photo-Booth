@@ -11,8 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const platformTypes = {
         instagram: ['Post', 'Story'],
-        facebook: ['Post'],
-        tiktok: ['Story']
+        facebook: ['Post', 'Story'],
+        tiktok: ['Post', 'Story']
     };
 
     platformCards.forEach(card => {

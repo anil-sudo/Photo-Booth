@@ -58,4 +58,46 @@ document.addEventListener('DOMContentLoaded', () => {
             overlay.classList.toggle('active', isLoading);
         }
     };
+
+    // Populate Frame Gallery
+    const populateFrameGallery = async (platform, type) => {
+        const gallery = document.getElementById('frame-gallery');
+        if (!gallery) return;
+
+        gallery.innerHTML = '';
+        
+        const config = FRAME_CONFIG[platform]?.[type];
+        if (!config || !config.frames) return;
+        
+        config.frames.forEach((frame, index) => {
+            const framePath = `assets/frames/${platform}/${type}/${frame.file}`;
+            
+            // Thumbnail
+            const item = document.createElement('div');
+            item.className = 'frame-item' + (index === 0 ? ' active' : '');
+            item.title = frame.name;
+            
+            const img = new Image();
+            img.src = framePath;
+            
+            img.onload = () => {
+                item.appendChild(img);
+                gallery.appendChild(item);
+                
+                item.addEventListener('click', () => {
+                    document.querySelectorAll('.frame-item').forEach(el => el.classList.remove('active'));
+                    item.classList.add('active');
+                    if (window.setFrame) window.setFrame(framePath);
+                });
+            };
+
+            img.onerror = () => {
+                console.warn(`Template missing: ${framePath}`);
+                item.remove();
+            };
+        });
+    };
+
+    // Initial population
+    populateFrameGallery(platform, type);
 });

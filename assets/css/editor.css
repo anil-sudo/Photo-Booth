@@ -27,6 +27,8 @@ body {
   flex-direction: column;
   padding: 1.5rem;
   z-index: 10;
+  overflow-y: auto;
+  max-height: 100vh;
 }
 
 .sidebar h2 {
@@ -83,6 +85,59 @@ body {
 input[type=range] {
   width: 100%;
   accent-color: var(--primary-color);
+}
+
+.btn-icon-sm {
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-icon-sm:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nudge-section {
+  margin-top: 1.5rem;
+}
+
+.nudge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 40px);
+  grid-template-rows: repeat(3, 40px);
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn-nudge {
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.btn-nudge:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-nudge#nudge-reset:hover {
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
 }
 
 /* Canvas Area */

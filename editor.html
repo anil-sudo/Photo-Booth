@@ -44,11 +44,34 @@
 
         <div class="control-group">
             <span class="control-label">Adjust Image</span>
+            
             <div class="slider-container">
-                <label style="font-size: 0.75rem;">Zoom</label>
-                <input type="range" id="zoom-slider" min="0.1" max="3" step="0.01" value="1">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                    <label style="font-size: 0.75rem;">Zoom</label>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button id="zoom-out-btn" class="btn-icon-sm"><i class="fas fa-search-minus"></i></button>
+                        <button id="zoom-in-btn" class="btn-icon-sm"><i class="fas fa-search-plus"></i></button>
+                    </div>
+                </div>
+                <input type="range" id="zoom-slider" min="0.1" max="5" step="0.01" value="1">
             </div>
-            <p style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.5rem;">Tip: Drag the image to reposition.</p>
+
+            <div class="nudge-section">
+                <label style="display: block; font-size: 0.75rem; margin-bottom: 0.5rem;">Position</label>
+                <div class="nudge-grid">
+                    <div></div>
+                    <button class="btn-nudge" id="nudge-up"><i class="fas fa-chevron-up"></i></button>
+                    <div></div>
+                    <button class="btn-nudge" id="nudge-left"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-nudge" id="nudge-reset" title="Reset View"><i class="fas fa-sync-alt"></i></button>
+                    <button class="btn-nudge" id="nudge-right"><i class="fas fa-chevron-right"></i></button>
+                    <div></div>
+                    <button class="btn-nudge" id="nudge-down"><i class="fas fa-chevron-down"></i></button>
+                    <div></div>
+                </div>
+            </div>
+            
+            <p style="font-size: 0.75rem; color: var(--text-dim); margin-top: 1rem;">Tip: Drag the image or use mouse wheel to reposition and zoom.</p>
         </div>
 
         <div class="control-group" style="margin-top: auto;">
@@ -93,5 +116,6 @@
     <script src="assets/js/camera.js"></script>
     <script src="assets/js/upload.js"></script>
     <script src="assets/js/canvas.js"></script>
+    <script src="assets/js/editor.js"></script>
 </body>
 </html>

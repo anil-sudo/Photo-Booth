@@ -127,7 +127,7 @@ function initKeyboardShortcuts() {
     // Ctrl/Cmd + S → Download
     if ((e.ctrlKey || e.metaKey) && e.key === 's') {
       e.preventDefault();
-      document.getElementById('btn-download')?.click();
+      document.getElementById('download-btn')?.click();
       return;
     }
 
@@ -138,25 +138,20 @@ function initKeyboardShortcuts() {
 
     // C → Camera
     if (e.key === 'c' || e.key === 'C') {
-      document.getElementById('btn-camera')?.click();
-    }
-
-    // R → Render
-    if (e.key === 'r' || e.key === 'R') {
-      document.getElementById('btn-render')?.click();
+      document.getElementById('open-camera-btn')?.click();
     }
 
     // +/- → Zoom
     if (e.key === '+' || e.key === '=') {
-      document.getElementById('btn-zoom-in')?.click();
+      document.getElementById('zoom-in-btn')?.click();
     }
     if (e.key === '-' || e.key === '_') {
-      document.getElementById('btn-zoom-out')?.click();
+      document.getElementById('zoom-out-btn')?.click();
     }
 
     // 0 → Reset zoom
     if (e.key === '0') {
-      document.getElementById('btn-reset')?.click();
+      document.getElementById('nudge-reset')?.click();
     }
   });
 }

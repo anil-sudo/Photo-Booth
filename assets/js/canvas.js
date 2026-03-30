@@ -120,9 +120,47 @@ window.setUserImage = (dataUrl) => {
     userImage.src = dataUrl;
 };
 
-// Zoom handler
+// Zoom functionality
+function updateZoom(newScale) {
+    photoScale = Math.max(0.1, Math.min(5, newScale));
+    zoomSlider.value = photoScale;
+    render();
+}
+
+// Zoom via buttons
+document.getElementById('zoom-in-btn').addEventListener('click', () => updateZoom(photoScale + 0.1));
+document.getElementById('zoom-out-btn').addEventListener('click', () => updateZoom(photoScale - 0.1));
+
+// Zoom handler (Slider)
 zoomSlider.addEventListener('input', (e) => {
     photoScale = parseFloat(e.target.value);
+    render();
+});
+
+// Zoom via Wheel
+canvas.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const delta = e.deltaY > 0 ? -0.05 : 0.05;
+    updateZoom(photoScale + delta);
+}, { passive: false });
+
+// Nudge functionality
+function nudge(dx, dy) {
+    photoX += dx;
+    photoY += dy;
+    render();
+}
+
+document.getElementById('nudge-up').addEventListener('click', () => nudge(0, -10));
+document.getElementById('nudge-down').addEventListener('click', () => nudge(0, 10));
+document.getElementById('nudge-left').addEventListener('click', () => nudge(-10, 0));
+document.getElementById('nudge-right').addEventListener('click', () => nudge(10, 0));
+document.getElementById('nudge-reset').addEventListener('click', () => {
+    if (!userImageLoaded) return;
+    photoScale = 1;
+    zoomSlider.value = 1;
+    photoX = (canvas.width - userImage.width * initialPhotoScale) / 2;
+    photoY = (canvas.height - userImage.height * initialPhotoScale) / 2;
     render();
 });
 

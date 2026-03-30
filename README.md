@@ -22,13 +22,6 @@ python3 -m http.server 8080
 npx serve .
 ```
 
-### Option C — PHP Server (with save.php backend)
-```bash
-cd photo-booth-app
-php -S localhost:8080
-# Open: http://localhost:8080
-```
-
 ---
 
 ## 📁 Folder Structure
@@ -48,8 +41,6 @@ photo-booth-app/
 │       ├── upload.js   ← File upload + drag & drop
 │       ├── canvas.js   ← Canvas merging, drag, zoom, download
 │       └── editor.js   ← Editor orchestrator + keyboard shortcuts
-├── backend/
-│   └── save.php        ← Optional: save images server-side
 └── README.md
 ```
 

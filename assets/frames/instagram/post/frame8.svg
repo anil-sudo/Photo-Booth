@@ -1,0 +1,21 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Modern Magazine -->
+  <rect width="1080" height="1080" fill="#fcfaf7" />
+  
+  <!-- Masthead -->
+  <rect x="0" y="0" width="1080" height="150" fill="#111" />
+  <text x="540" y="100" text-anchor="middle" fill="#fff" font-family="serif" font-size="72" font-weight="bold" letter-spacing="10">EDITORIAL</text>
+  
+  <!-- Sidebar info -->
+  <text x="50" y="200" fill="#333" font-family="sans-serif" font-size="18" font-weight="bold">VOL. 12 / ISSUE 04</text>
+  <text x="50" y="230" fill="#666" font-family="sans-serif" font-size="14">SPRING 2026</text>
+
+  <!-- Accent Lines -->
+  <rect x="50" y="250" width="40" height="4" fill="#d4af37" />
+
+  <!-- Photo Area -->
+  <rect x="150" y="200" width="780" height="780" fill="#ffffff" />
+  
+  <!-- Footer -->
+  <text x="540" y="1040" text-anchor="middle" fill="#111" font-family="serif" font-size="24" font-style="italic">Discover the art of simplicity</text>
+</svg>

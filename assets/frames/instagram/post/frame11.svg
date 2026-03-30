@@ -1,0 +1,19 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft Pastel Dream -->
+  <defs>
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a1c4fd" />
+      <stop offset="100%" stop-color="#c2e9fb" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1080" height="1080" fill="url(#cloudGrad)" />
+  
+  <!-- Fluffy clouds/blobs -->
+  <circle cx="100" cy="100" r="200" fill="#ffffff" opacity="0.3" />
+  <circle cx="900" cy="200" r="250" fill="#ffdde1" opacity="0.3" />
+  <circle cx="400" cy="1000" r="300" fill="#ee9ca7" opacity="0.2" />
+
+  <!-- Photo Area -->
+  <rect x="120" y="120" width="840" height="840" rx="40" fill="#ffffff" />
+</svg>

@@ -1,0 +1,10 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ocean Mist (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#f0fbff" />
+  <g fill="#0077b6" opacity="0.2">
+    <path d="M 0 1800 Q 270 1700 540 1800 T 1080 1800 L 1080 1920 L 0 1920 Z" />
+    <circle cx="100" cy="1820" r="10" />
+    <circle cx="800" cy="1780" r="8" />
+  </g>
+  <rect x="80" y="100" width="920" height="1720" fill="#ffffff" />
+</svg>

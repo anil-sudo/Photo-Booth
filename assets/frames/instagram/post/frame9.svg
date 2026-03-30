@@ -1,0 +1,21 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Art Deco Gold -->
+  <rect width="1080" height="1080" fill="#003d33" />
+  
+  <!-- Patterns -->
+  <defs>
+    <pattern id="artDeco" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 0 50 L 50 0 L 100 50 L 50 100 Z" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.4" />
+      <circle cx="50" cy="50" r="10" fill="#d4af37" opacity="0.2" />
+    </pattern>
+  </defs>
+  
+  <rect width="1080" height="1080" fill="url(#artDeco)" />
+  
+  <!-- Frame Border -->
+  <rect x="80" y="80" width="920" height="920" fill="none" stroke="#d4af37" stroke-width="15" />
+  <rect x="100" y="100" width="880" height="880" fill="none" stroke="#d4af37" stroke-width="2" />
+
+  <!-- Photo Area -->
+  <rect x="120" y="120" width="840" height="840" fill="#ffffff" />
+</svg>

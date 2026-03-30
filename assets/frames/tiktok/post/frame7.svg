@@ -1,0 +1,13 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Moody Shadows TikTok -->
+  <rect width="1080" height="1920" fill="#1e1e1e" />
+  
+  <g opacity="0.6">
+    <rect x="0" y="100" width="1080" height="150" fill="#000" transform="skewY(-10)" />
+    <rect x="0" y="600" width="1080" height="150" fill="#000" transform="skewY(-10)" />
+    <rect x="0" y="1100" width="1080" height="150" fill="#000" transform="skewY(-10)" />
+  </g>
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>

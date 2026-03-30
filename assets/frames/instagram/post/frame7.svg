@@ -1,0 +1,18 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Moody Shadows -->
+  <rect width="1080" height="1080" fill="#2c2c2c" />
+  
+  <!-- Blind Shadows (Diagonal Lines) -->
+  <g opacity="0.6">
+    <rect x="-100" y="100" width="1500" height="80" fill="#000" transform="rotate(-30 540 540) translate(0, 0)" />
+    <rect x="-100" y="300" width="1500" height="80" fill="#000" transform="rotate(-30 540 540) translate(0, 0)" />
+    <rect x="-100" y="500" width="1500" height="80" fill="#000" transform="rotate(-30 540 540) translate(0, 0)" />
+    <rect x="-100" y="700" width="1500" height="80" fill="#000" transform="rotate(-30 540 540) translate(0, 0)" />
+    <rect x="-100" y="900" width="1500" height="80" fill="#000" transform="rotate(-30 540 540) translate(0, 0)" />
+  </g>
+
+  <rect x="0" y="0" width="1080" height="1080" fill="none" stroke="#444" stroke-width="100" />
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="880" fill="#ffffff" />
+</svg>

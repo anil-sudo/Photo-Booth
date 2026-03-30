@@ -1,0 +1,15 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Boho TikTok -->
+  <rect width="1080" height="1920" fill="#fdf6e3" />
+  
+  <g opacity="0.4">
+    <ellipse cx="100" cy="1800" rx="300" ry="200" fill="#d3a588" />
+    <ellipse cx="1000" cy="100" rx="400" ry="300" fill="#e6d5b8" />
+  </g>
+  
+  <!-- Subtle TikTok Music Note Icon (Aesthetic) -->
+  <path d="M 950 1800 Q 980 1800 1000 1780 L 1000 1700 L 1030 1710" fill="none" stroke="#333" stroke-width="4" opacity="0.2" />
+
+  <!-- Photo Area -->
+  <rect x="80" y="100" width="920" height="1720" fill="#ffffff" />
+</svg>

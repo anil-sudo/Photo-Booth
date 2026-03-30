@@ -1,0 +1,21 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Boho Frame -->
+  <rect width="1080" height="1080" fill="#fdf6e3" />
+  
+  <!-- Organic Shapes -->
+  <circle cx="100" cy="100" r="150" fill="#d3a588" opacity="0.4" />
+  <circle cx="980" cy="980" r="200" fill="#e6d5b8" opacity="0.6" />
+  <path d="M 0 800 Q 200 700 400 800 T 800 800 L 800 1080 L 0 1080 Z" fill="#c2b280" opacity="0.3" />
+  
+  <!-- "Leaves" -->
+  <g transform="translate(850, 150) rotate(45)">
+    <ellipse cx="0" cy="0" rx="20" ry="60" fill="#8a9a5b" opacity="0.5" />
+    <ellipse cx="30" cy="20" rx="15" ry="40" fill="#8a9a5b" opacity="0.4" />
+  </g>
+
+  <!-- Photo Cutout Area (ProcessFrameTransparency will handle this) -->
+  <rect x="100" y="100" width="880" height="880" fill="#ffffff" />
+  
+  <!-- Border Accent -->
+  <rect x="80" y="80" width="920" height="920" fill="none" stroke="#d3a588" stroke-width="2" opacity="0.5" />
+</svg>

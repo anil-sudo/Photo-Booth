@@ -1,0 +1,23 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cyberpunk Glow Story -->
+  <rect width="1080" height="1920" fill="#050510" />
+  
+  <defs>
+    <filter id="neonBlur">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="40" y="40" width="1000" height="1840" fill="none" stroke="#00f2ff" stroke-width="6" filter="url(#neonBlur)" opacity="0.8" />
+  <rect x="60" y="60" width="960" height="1800" fill="none" stroke="#7000ff" stroke-width="4" filter="url(#neonBlur)" />
+  
+  <path d="M 0 500 L 40 500 L 60 480" fill="none" stroke="#00f2ff" stroke-width="3" filter="url(#neonBlur)" />
+  <path d="M 1080 1500 L 1040 1500 L 1020 1520" fill="none" stroke="#7000ff" stroke-width="3" filter="url(#neonBlur)" />
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>

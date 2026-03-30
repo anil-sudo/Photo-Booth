@@ -1,0 +1,15 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Enchanted Forest (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#14362d" />
+  <defs>
+    <filter id="glowForestStory">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+  </defs>
+  <g opacity="0.4">
+    <circle cx="200" cy="200" r="150" fill="#2d6a4f" />
+    <circle cx="900" cy="400" r="300" fill="#40916c" />
+    <circle cx="300" cy="100" r="10" fill="#fff" filter="url(#glowForestStory)" />
+  </g>
+  <rect x="100" y="150" width="880" height="1620" fill="#ffffff" />
+</svg>

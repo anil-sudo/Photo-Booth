@@ -1,0 +1,14 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Golden Hour TikTok Story -->
+  <rect width="1080" height="1920" fill="#fffaf5" />
+  <defs>
+    <radialGradient id="sunGlowTKS" cx="90%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#ffcc33" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ff6600" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sunGlowTKS)" opacity="0.3" />
+
+  <!-- Photo Area -->
+  <rect x="60" y="60" width="960" height="1800" fill="#ffffff" />
+</svg>

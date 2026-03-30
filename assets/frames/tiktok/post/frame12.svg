@@ -1,0 +1,11 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Classic Polaroid TikTok -->
+  <rect width="1080" height="1920" fill="#fcfcfc" />
+  
+  <rect x="50" y="100" width="980" height="1600" fill="#fff" stroke="#eee" stroke-width="2" />
+  
+  <text x="540" y="1800" text-anchor="middle" fill="#222" font-family="cursive" font-size="52">#TRENDING</text>
+
+  <!-- Photo Area -->
+  <rect x="100" y="150" width="880" height="1500" fill="#ffffff" />
+</svg>

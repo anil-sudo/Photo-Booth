@@ -1,0 +1,14 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hanging Vines (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#fcfdf9" />
+  
+  <g stroke="#606c38" fill="none" stroke-width="2" opacity="0.4">
+    <path d="M 0 0 Q 200 400 100 800" />
+    <circle cx="100" cy="800" r="10" fill="#606c38" />
+    <path d="M 1080 0 Q 800 500 1000 1000" />
+    <circle cx="1000" cy="1000" r="12" fill="#606c38" />
+  </g>
+
+  <!-- Photo Area -->
+  <rect x="120" y="120" width="840" height="1680" fill="#ffffff" />
+</svg>

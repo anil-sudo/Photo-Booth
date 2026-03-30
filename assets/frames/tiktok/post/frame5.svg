@@ -1,0 +1,18 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Retro Film TikTok -->
+  <rect width="1080" height="1920" fill="#121212" />
+  
+  <g fill="#333">
+    <rect x="20" y="100" width="40" height="60" rx="10" />
+    <rect x="20" y="960" width="40" height="60" rx="10" />
+    <rect x="20" y="1820" width="40" height="60" rx="10" />
+    <rect x="1020" y="100" width="40" height="60" rx="10" />
+    <rect x="1020" y="960" width="40" height="60" rx="10" />
+    <rect x="1020" y="1820" width="40" height="60" rx="10" />
+  </g>
+
+  <text x="540" y="80" text-anchor="middle" fill="#ff6b00" font-family="monospace" font-size="32" font-weight="bold">TIKTOK ANALOG</text>
+
+  <!-- Photo Area -->
+  <rect x="100" y="120" width="880" height="1680" fill="#ffffff" />
+</svg>

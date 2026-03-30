@@ -1,0 +1,9 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Boho TikTok Story -->
+  <rect width="1080" height="1920" fill="#fdf6e3" />
+  <circle cx="100" cy="1820" r="300" fill="#d3a588" opacity="0.3" />
+  <circle cx="980" cy="100" r="400" fill="#e6d5b8" opacity="0.4" />
+  
+  <!-- Photo Area -->
+  <rect x="80" y="150" width="920" height="1620" fill="#ffffff" />
+</svg>

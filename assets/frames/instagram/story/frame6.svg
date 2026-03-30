@@ -1,0 +1,23 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Golden Hour Story -->
+  <defs>
+    <linearGradient id="warmSun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a9e" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#fecfef" stop-opacity="0.3" />
+    </linearGradient>
+    <radialGradient id="sunBurst" cx="90%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ffcc33" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="#fffaf5" />
+  <rect width="1080" height="1920" fill="url(#warmSun)" />
+  <circle cx="972" cy="192" r="600" fill="url(#sunBurst)" />
+
+  <!-- Shadow Overlays -->
+  <path d="M 0 0 Q 300 400 0 800 Q 150 1200 0 1600 L 0 1920 L 400 1920 Q 300 1500 400 1200 T 200 0 Z" fill="#663300" opacity="0.1" />
+
+  <!-- Photo Area -->
+  <rect x="60" y="100" width="960" height="1720" fill="#ffffff" />
+</svg>

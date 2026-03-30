@@ -1,0 +1,33 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Retro Film Story -->
+  <rect width="1080" height="1920" fill="#121212" />
+  
+  <!-- Film Edge Notches -->
+  <g fill="#333">
+    <rect x="20" y="100" width="40" height="60" rx="10" />
+    <rect x="20" y="300" width="40" height="60" rx="10" />
+    <rect x="20" y="500" width="40" height="60" rx="10" />
+    <rect x="20" y="700" width="40" height="60" rx="10" />
+    <rect x="20" y="900" width="40" height="60" rx="10" />
+    <rect x="20" y="1100" width="40" height="60" rx="10" />
+    <rect x="20" y="1300" width="40" height="60" rx="10" />
+    <rect x="20" y="1500" width="40" height="60" rx="10" />
+    <rect x="20" y="1700" width="40" height="60" rx="10" />
+
+    <rect x="1020" y="100" width="40" height="60" rx="10" />
+    <rect x="1020" y="300" width="40" height="60" rx="10" />
+    <rect x="1020" y="500" width="40" height="60" rx="10" />
+    <rect x="1020" y="700" width="40" height="60" rx="10" />
+    <rect x="1020" y="900" width="40" height="60" rx="10" />
+    <rect x="1020" y="1100" width="40" height="60" rx="10" />
+    <rect x="1020" y="1300" width="40" height="60" rx="10" />
+    <rect x="1020" y="1500" width="40" height="60" rx="10" />
+    <rect x="1020" y="1700" width="40" height="60" rx="10" />
+  </g>
+
+  <text x="80" y="80" fill="#ff6b00" font-family="monospace" font-size="28" font-weight="bold">PORTRA 400</text>
+  <text x="950" y="1880" fill="#ff6b00" font-family="monospace" font-size="28" font-weight="bold">12</text>
+
+  <!-- Photo Area -->
+  <rect x="100" y="150" width="880" height="1620" fill="#ffffff" />
+</svg>

@@ -1,0 +1,16 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Golden Hour TikTok -->
+  <rect width="1080" height="1920" fill="#fff4e6" />
+  <defs>
+    <linearGradient id="tiktokGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a9e" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#fecfef" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#tiktokGold)" />
+  
+  <path d="M 0 0 Q 500 500 0 1000 Q 500 1500 0 1920" fill="#663300" opacity="0.05" />
+
+  <!-- Photo Area -->
+  <rect x="60" y="60" width="960" height="1800" fill="#ffffff" />
+</svg>

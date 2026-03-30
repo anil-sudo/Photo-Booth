@@ -1,0 +1,16 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ethereal Butterflies (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#f5f0ff" />
+  <defs>
+    <filter id="softGlowStory">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+  <g fill="#9b5de5" opacity="0.3" filter="url(#softGlowStory)">
+    <path d="M 100 100 Q 150 50 200 100 Q 150 150 100 100 Z" />
+    <path d="M 900 1800 Q 950 1750 1000 1800 Q 950 1850 900 1800 Z" />
+    <circle cx="500" cy="200" r="5" />
+    <circle cx="600" cy="1800" r="8" />
+  </g>
+  <rect x="80" y="80" width="920" height="1760" fill="#ffffff" />
+</svg>

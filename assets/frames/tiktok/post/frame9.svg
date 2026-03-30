@@ -1,0 +1,16 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Art Deco TikTok -->
+  <rect width="1080" height="1920" fill="#003d33" />
+  
+  <rect x="50" y="50" width="980" height="1820" fill="none" stroke="#d4af37" stroke-width="12" />
+  
+  <g transform="translate(540, 50)">
+    <path d="M -100 0 L 0 50 L 100 0" fill="#d4af37" />
+  </g>
+  <g transform="translate(540, 1870)">
+    <path d="M -100 0 L 0 -50 L 100 0" fill="#d4af37" />
+  </g>
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>

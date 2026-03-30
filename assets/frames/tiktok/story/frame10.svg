@@ -1,0 +1,18 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cyberpunk TikTok Story -->
+  <rect width="1080" height="1920" fill="#050510" />
+  <defs>
+    <filter id="neonBlurTKS2">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="40" y="40" width="1000" height="1840" fill="none" stroke="#69C9D0" stroke-width="6" filter="url(#neonBlurTKS2)" />
+  <rect x="60" y="60" width="960" height="1800" fill="none" stroke="#EE1D52" stroke-width="4" filter="url(#neonBlurTKS2)" opacity="0.8" />
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>

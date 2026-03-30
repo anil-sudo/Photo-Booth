@@ -1,0 +1,19 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Luxury Marble Frame -->
+  <rect width="1080" height="1080" fill="#fdfdfd" />
+  
+  <!-- Marble Veins -->
+  <g opacity="0.2">
+    <path d="M 0 100 Q 200 150 400 50 T 800 200" fill="none" stroke="#ccc" stroke-width="2" />
+    <path d="M 100 0 Q 150 200 50 400 T 200 800" fill="none" stroke="#bbb" stroke-width="1.5" />
+    <path d="M 1080 400 Q 800 450 600 600 T 200 1080" fill="none" stroke="#ddd" stroke-width="3" />
+    <path d="M 400 1080 Q 450 800 600 600 T 1080 200" fill="none" stroke="#ccc" stroke-width="2" />
+  </g>
+
+  <!-- Gold Trim -->
+  <rect x="50" y="50" width="980" height="980" fill="none" stroke="#d4af37" stroke-width="10" />
+  <rect x="65" y="65" width="950" height="950" fill="none" stroke="#d4af37" stroke-width="2" />
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="880" fill="#ffffff" />
+</svg>

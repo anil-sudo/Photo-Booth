@@ -1,0 +1,10 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tropical Oasis (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#f0fff4" />
+  <g opacity="0.4" fill="#2d6a4f">
+    <path d="M 0 0 Q 300 100 0 500 Z" />
+    <path d="M 1080 1920 Q 700 1800 1080 1400 Z" />
+    <path d="M 900 0 Q 1080 200 1080 0" fill="none" stroke="#2d6a4f" stroke-width="40" />
+  </g>
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>

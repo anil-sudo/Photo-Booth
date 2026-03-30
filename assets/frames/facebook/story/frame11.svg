@@ -1,0 +1,9 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Boho Dried Flowers (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#fdfaf5" />
+  <g opacity="0.4" stroke="#c2b280" fill="none" stroke-width="2">
+    <path d="M 0 1920 Q 200 1500 400 1920" />
+    <path d="M 1080 0 Q 800 400 1080 800" />
+  </g>
+  <rect x="100" y="200" width="880" height="1520" fill="#ffffff" />
+</svg>

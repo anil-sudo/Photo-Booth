@@ -1,0 +1,14 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Retro Film TikTok Story -->
+  <rect width="1080" height="1920" fill="#121212" />
+  <g fill="#333">
+    <rect x="20" y="200" width="40" height="60" rx="10" />
+    <rect x="20" y="1720" width="40" height="60" rx="10" />
+    <rect x="1020" y="200" width="40" height="60" rx="10" />
+    <rect x="1020" y="1720" width="40" height="60" rx="10" />
+  </g>
+  <text x="540" y="100" text-anchor="middle" fill="#ff6b00" font-family="monospace" font-size="32" font-weight="bold">TIKTOK STORY</text>
+
+  <!-- Photo Area -->
+  <rect x="100" y="150" width="880" height="1620" fill="#ffffff" />
+</svg>

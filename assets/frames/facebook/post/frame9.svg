@@ -1,0 +1,17 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wildflower Garden (Nature & Beauty) -->
+  <rect width="1080" height="1920" fill="#fffdfa" />
+  
+  <g opacity="0.5">
+    <path d="M 50 1920 L 50 1700 M 50 1750 L 80 1720" stroke="#8a9a5b" stroke-width="3" />
+    <circle cx="50" cy="1700" r="10" fill="#f4a261" />
+    
+    <path d="M 1030 1920 L 1030 1750 M 1030 1800 L 1000 1770" stroke="#8a9a5b" stroke-width="3" />
+    <circle cx="1030" cy="1750" r="12" fill="#e76f51" />
+    
+    <circle cx="540" cy="50" r="100" fill="#e9c46a" opacity="0.2" />
+  </g>
+
+  <!-- Photo Area -->
+  <rect x="80" y="100" width="920" height="1720" fill="#ffffff" />
+</svg>

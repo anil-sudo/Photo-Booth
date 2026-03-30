@@ -1,0 +1,28 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Golden Hour Glow -->
+  <rect width="1080" height="1080" fill="#fff4e6" />
+  
+  <!-- Warm Gradients -->
+  <defs>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#ffcc33" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ff6600" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="warmSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9966" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#ff5e62" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#warmSky)" />
+  <circle cx="900" cy="100" r="400" fill="url(#sunGlow)" />
+
+  <!-- Leaf Shadows -->
+  <g opacity="0.15">
+    <path d="M 0 0 C 100 200 50 400 0 600 L 0 1080 L 200 1080 C 150 800 200 600 300 400 C 400 200 300 100 200 0 Z" fill="#663300" />
+    <path d="M 500 0 C 600 100 700 200 800 100 L 1080 0 Z" fill="#663300" />
+  </g>
+
+  <!-- Photo Area -->
+  <rect x="80" y="80" width="920" height="920" fill="#ffffff" />
+</svg>

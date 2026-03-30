@@ -1,0 +1,23 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cyberpunk TikTok -->
+  <rect width="1080" height="1920" fill="#050510" />
+  
+  <defs>
+    <filter id="neonTikTok">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="40" y="40" width="1000" height="1840" fill="none" stroke="#69C9D0" stroke-width="6" filter="url(#neonTikTok)" /> <!-- TikTok Cyan -->
+  <rect x="55" y="55" width="970" height="1810" fill="none" stroke="#EE1D52" stroke-width="4" filter="url(#neonTikTok)" opacity="0.8" /> <!-- TikTok Pink -->
+  
+  <path d="M 0 0 L 100 100" fill="none" stroke="#69C9D0" stroke-width="2" filter="url(#neonTikTok)" transform="translate(900, 100)" />
+  <path d="M 0 0 L -100 100" fill="none" stroke="#EE1D52" stroke-width="2" filter="url(#neonTikTok)" transform="translate(180, 1720)" />
+
+  <!-- Photo Area -->
+  <rect x="100" y="100" width="880" height="1720" fill="#ffffff" />
+</svg>
